@@ -43,8 +43,3 @@ Add your AWS key ID , access secret, region and bucket name to the .env file.
 `./bin/webpack-dev-server`
 
 `bundle exec guard`
-
-Development
-- Guard
-- Webpack assets
-- Using the Procfile
