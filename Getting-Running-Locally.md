@@ -1,6 +1,6 @@
 # Prerequisites for Mac/Linux
 
-### Install Brew
+### Install Brew 
 Mac : 
 [Here](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/)
 
@@ -34,16 +34,8 @@ npm run init
 
 ### AWS Account for image storage
 Get a AWS account.
-
 Create a s3 bucket.
-
-Copy the `.env.example` file to `.env`
-```
-cp .env.example .env
-```
 Add your AWS key ID , access secret, region and bucket name to the .env file.
-
-
 
 ### Running it finally
 `rails server`
