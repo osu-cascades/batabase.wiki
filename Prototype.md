@@ -1,0 +1,1 @@
+The prototype of the final application is located in the `public/prototype` directory. Serve the app and navigate to http://localhost:3000/prototype/home.html to view.
