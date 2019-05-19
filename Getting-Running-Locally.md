@@ -38,7 +38,9 @@ Create a s3 bucket.
 Add your AWS key ID , access secret, region and bucket name to the .env file.
 
 ### Running it finally
-`npm run start`
+`rails server`
+`./bin/webpack-dev-server`
+`bundle exec guard`
 
 Development
 - Guard
