@@ -10,3 +10,4 @@ AWS Account for image storage
 Development
 - Guard
 - Webpack assets
+- Using the Procfile
