@@ -17,11 +17,21 @@ curl -L https://get.rvm.io | bash -s stable --auto-dotfiles --autolibs=enable --
 rvm get stable --autolibs=enable --auto-dotfiles
 rvm install 2.5.1
 rvm use 2.5.1
- ```
+```
 
-Cloning and Install
+### Install NPM 
+` brew install node `
 
-AWS Account for image storage
+### Install bundler
+` rvm @global do gem install bundler ` 
+
+### Cloning and Install
+``` git clone git@github.com:osu-cascades/batabase.git ```
+``` cd .batabase/ ```
+``` npm install ```
+``` bundle install ```
+
+### AWS Account for image storage
 
 Development
 - Guard
