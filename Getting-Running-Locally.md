@@ -1,7 +1,23 @@
-Prerequisites
-- Postgresql brew install postgresql
-- Ruby 2.5.1 rvm use ruby-2.5.1
-- Node
+# Prerequisites for Mac/Linux
+
+### Install Brew
+Mac : 
+[Here](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/)
+
+Linux : 
+[Here](https://docs.brew.sh/Homebrew-on-Linux)
+
+Once you have brew installed
+ 
+### Install postgresql
+``` brew install postgresql ```
+### Install RVM and Ruby 2.5.1
+``` 
+curl -L https://get.rvm.io | bash -s stable --auto-dotfiles --autolibs=enable --ruby
+rvm get stable --autolibs=enable --auto-dotfiles
+rvm install 2.5.1
+rvm use 2.5.1
+ ```
 
 Cloning and Install
 
