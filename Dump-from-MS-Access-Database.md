@@ -7,7 +7,7 @@ The tool we used to create the dump from the Access database is [Bullzip](http:/
 Once you have obtained the dump you can create a local Postgres database:
 
 1. Drop database if currently exists
-    * `psql -d postgres -c "DROP DATABASE batabase_development`
+    * `psql -d postgres -c "DROP DATABASE batabase_development"`
 2. Create fresh db
     * `createdb batabase_development`
 3. Execute dump on new database
