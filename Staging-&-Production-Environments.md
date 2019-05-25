@@ -34,5 +34,5 @@ Anytime new data is added from a new db dump, the data will need to be moved fro
 
 ```
 > heroku pg:reset --remote staging
-> pg:push batabase_development DATABASE_URL --remote staging
+> heroku pg:push batabase_development DATABASE_URL --remote staging
 ```
